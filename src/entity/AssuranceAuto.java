@@ -1,4 +1,4 @@
-public class AssuranceAuto extends Assurance{
+/*public class AssuranceAuto extends Assurance{
 
     private String immat;
     private int puissance;
@@ -57,3 +57,4 @@ public class AssuranceAuto extends Assurance{
         this.bonus = bonus;
     }
 }
+*/

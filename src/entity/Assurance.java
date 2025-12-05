@@ -1,15 +1,44 @@
-public abstract class  Assurance {
+package entity;
 
+public class Assurance {
+    protected int id;
    protected String nomClient;
    protected String numero;
    protected double montant;
 
    private static int compteur = 0;
 
+    public Assurance() {
+    }
+
     public Assurance(String nomClient, double montant) {
         this.nomClient = nomClient;
         this.montant = montant;
         numero = getGenerateNumero();
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setNomClient(String nomClient) {
+        this.nomClient = nomClient;
+    }
+
+    public void setNumero(String numero) {
+        this.numero = numero;
+    }
+
+    public void setMontant(double montant) {
+        this.montant = montant;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public static void setCompteur(int compteur) {
+        Assurance.compteur = compteur;
     }
 
     public String getNomClient() {
@@ -28,8 +57,12 @@ public abstract class  Assurance {
         return String.format("ASS%04d", compteur++);
     }
 
-    public abstract double calulPrime();
-    public abstract String getTypeAssurance();
+    public  double calulPrime(){
+        return 0;
+    }
+    public  String getTypeAssurance(){
+       return "Assurance";
+    }
 
     public double calculCoutTotal(int a){
 
@@ -44,6 +77,7 @@ public abstract class  Assurance {
     @java.lang.Override
     public java.lang.String toString() {
         return "Assurance{" +
+                "Id='" + id + '\'' +
                 "nomClient='" + nomClient + '\'' +
                 ", numero='" + numero + '\'' +
                 ", montant=" + montant +

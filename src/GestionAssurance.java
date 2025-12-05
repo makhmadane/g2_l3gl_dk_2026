@@ -1,4 +1,4 @@
-public class GestionAssurance {
+/*public class GestionAssurance {
     public void afficherInfos(Assurance a){
         System.out.println("Prime = " + a.calulPrime());
         System.out.println(a);
@@ -26,3 +26,4 @@ public class GestionAssurance {
         System.out.println("Prime total = "+ somme);
     }
 }
+*/

@@ -1,4 +1,4 @@
-public class AssuranceHabitat extends Assurance {
+/*public class AssuranceHabitat extends Assurance {
 
     private String adresse;
     private double superficie;
@@ -34,3 +34,4 @@ public class AssuranceHabitat extends Assurance {
         return "Assurance  Habitation";
     }
 }
+*/

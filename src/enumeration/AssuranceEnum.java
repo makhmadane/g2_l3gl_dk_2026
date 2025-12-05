@@ -1,3 +1,5 @@
+package enumeration;
+
 public enum AssuranceEnum {
     Habitat("Assurance  Habitation"),
     Auto("ASSURANCE AUTOMOBILE");
